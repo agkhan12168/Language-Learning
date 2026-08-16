@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix LinguaDeutsch AI",
+  "description": "Advanced AI-powered German learning ecosystem with voice conversation, pronunciation coaching, multi-language translation (Urdu, Punjabi, English, etc.), grammar trainer, exams and interactive lessons.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
